@@ -1,4 +1,6 @@
-﻿# RaidGuard Lite — Free Telegram Raid Alerts for Rust (Oxide / Carbon)
+﻿<p align="center"><img src="icon_lite.png" alt="RaidGuard Lite" width="120"></p>
+
+# RaidGuard Lite — Free Telegram Raid Alerts for Rust (Oxide / Carbon)
 
 Lightweight, zero-overhead Rust server plugin that sends instant **Telegram** notifications when a player's base is under attack.
 
@@ -86,6 +88,7 @@ Lightweight, zero-overhead Rust server plugin that sends instant **Telegram** no
 ## 📄 License
 
 Copyright (c) 2026 RJohnDev. Free for personal server use. Redistribution or resale of modified versions is prohibited. Official Pro version: **[Boosty](https://boosty.to/rjohn_dev?utm_source=github&utm_medium=readme&utm_campaign=raidguard_lite_repo)**.
+
 
 
 
