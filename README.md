@@ -41,14 +41,12 @@ Lightweight, zero-overhead Rust server plugin that sends instant **Telegram** no
 
 ## 💬 Player & Admin Commands
 
-* /tg <ChatID> — Link your Telegram account (get your numeric ID from **@userinfobot**).
-* /tg test — Send a test notification.
-* /tg status — Check current link status.
-* /tg off — Unlink Telegram.
-* 
-aidguardlite.test <ChatID> — Server console test message.
-* 
-aidguardlite.sim <ChatID> — Server console simulated raid alert.
+* `/tg <ChatID>` — Link your Telegram account (get your numeric ID from **@userinfobot**).
+* `/tg test` — Send a test notification.
+* `/tg status` — Check current link status.
+* `/tg off` — Unlink Telegram.
+* `raidguardlite.test <ChatID>` — Server console test message.
+* `raidguardlite.sim <ChatID>` — Server console simulated raid alert.
 
 ---
 # 🇷🇺 RaidGuard Lite — Бесплатные уведомления о рейде в Telegram для Rust
@@ -78,18 +76,17 @@ aidguardlite.sim <ChatID> — Server console simulated raid alert.
 
 ## 💬 Команды игроков и консоли
 
-* /tg <ChatID> — Привязать свой Telegram (узнать числовой ID можно у **@userinfobot**).
-* /tg test — Отправить тестовое сообщение.
-* /tg status — Проверить статус привязки.
-* /tg off — Отвязать Telegram.
-* 
-aidguardlite.test <ChatID> — Тест отправки из консоли сервера.
-* 
-aidguardlite.sim <ChatID> — Симуляция рейд-уведомления из консоли сервера.
+* `/tg <ChatID>` — Привязать свой Telegram (узнать числовой ID можно у **@userinfobot**).
+* `/tg test` — Отправить тестовое сообщение.
+* `/tg status` — Проверить статус привязки.
+* `/tg off` — Отвязать Telegram.
+* `raidguardlite.test <ChatID>` — Тест отправки из консоли сервера.
+* `raidguardlite.sim <ChatID>` — Симуляция рейд-уведомления из консоли сервера.
 
 ## 📄 License
 
 Copyright (c) 2026 RJohnDev. Free for personal server use. Redistribution or resale of modified versions is prohibited. Official Pro version: **[Boosty](https://boosty.to/rjohn_dev?utm_source=github&utm_medium=readme&utm_campaign=raidguard_lite_repo)**.
+
 
 
 
