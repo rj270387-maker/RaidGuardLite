@@ -89,7 +89,9 @@ aidguardlite.sim <ChatID> — Симуляция рейд-уведомления
 
 ## 📄 License
 
-Free to use and modify for your Rust servers. Pro features and priority support are available on [Boosty](https://boosty.to/rjohn_dev?utm_source=github&utm_medium=readme&utm_campaign=raidguard_lite_repo).
+Copyright (c) 2026 RJohnDev. Free for personal server use. Redistribution or resale of modified versions is prohibited. Official Pro version: **[Boosty](https://boosty.to/rjohn_dev?utm_source=github&utm_medium=readme&utm_campaign=raidguard_lite_repo)**.
+
+
 
 
 
